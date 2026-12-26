@@ -1,0 +1,14 @@
+node_modules/
+dist/
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+*.db
+*.sqlite3
+.DS_Store
+*.pt
+*.pkl
+*.joblib
+models/

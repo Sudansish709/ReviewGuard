@@ -1,0 +1,301 @@
+Product_Name,Review_Text,Rating,Reviewer_ID,Account_Age,Total_Reviews,Verified_Purchase,Recent_Reviews,Avg_Rating,Label
+Item 0,Arrived late but works as described. Zipper stuck once after a week.,4,U0,324,19,1,0,4.02,0
+Item 1,"Great great great. Awesome quality. Best seller. Buy now, you will not regret!!!",5,U1,8,0,0,7,4.78,1
+Item 2,"Used it for a month: fit is true to size, stitching is fine, color faded slightly.",3,U2,1263,0,1,1,2.85,0
+Item 3,"Wow superb product, amazing amazing, perfect in every way, top quality!!!",4,U3,17,0,0,8,4.91,1
+Item 4,"Used it for a month: fit is true to size, stitching is fine, color faded slightly.",3,U4,112,31,1,0,3.17,0
+Item 5,"Best product ever!!! Amazing, perfect, must buy, five stars, highly recommend!!!",5,U5,11,6,1,9,4.61,1
+Item 6,"Battery lasts two days and the screen is sharp, though the charger feels flimsy.",4,U6,935,1,1,2,4.35,0
+Item 7,"Best product ever!!! Amazing, perfect, must buy, five stars, highly recommend!!!",5,U7,7,0,0,5,4.98,1
+Item 8,Arrived late but works as described. Zipper stuck once after a week.,3,U8,513,2,1,2,3.15,0
+Item 9,"Wow superb product, amazing amazing, perfect in every way, top quality!!!",5,U9,11,2,0,8,4.77,1
+Item 10,"Battery lasts two days and the screen is sharp, though the charger feels flimsy.",3,U10,90,24,1,1,3.96,0
+Item 11,"Great great great. Awesome quality. Best seller. Buy now, you will not regret!!!",5,U11,53,0,0,14,4.96,1
+Item 0,"Used it for a month: fit is true to size, stitching is fine, color faded slightly.",4,U12,519,7,1,0,3.87,0
+Item 1,"Great great great. Awesome quality. Best seller. Buy now, you will not regret!!!",5,U13,47,1,0,3,4.95,1
+Item 2,"Used it for a month: fit is true to size, stitching is fine, color faded slightly.",4,U14,1303,6,0,2,3.57,0
+Item 3,"Wow superb product, amazing amazing, perfect in every way, top quality!!!",4,U15,54,2,0,10,4.75,1
+Item 4,"Decent for the price. Sound is okay, bass is weak compared to my old pair.",2,U16,13,0,1,0,3.61,0
+Item 5,"Absolutely love it, life changing, everyone should buy this right now, 100% perfect!",4,U17,6,3,0,8,4.89,1
+Item 6,"Used it for a month: fit is true to size, stitching is fine, color faded slightly.",2,U18,968,3,1,1,4.16,0
+Item 7,"Wow superb product, amazing amazing, perfect in every way, top quality!!!",5,U19,40,2,1,4,4.69,1
+Item 8,"Battery lasts two days and the screen is sharp, though the charger feels flimsy.",3,U20,69,3,1,2,4.18,0
+Item 9,"Absolutely love it, life changing, everyone should buy this right now, 100% perfect!",4,U21,2,6,0,9,4.98,1
+Item 10,"Decent for the price. Sound is okay, bass is weak compared to my old pair.",4,U22,581,26,0,0,3.85,0
+Item 11,"Best product ever!!! Amazing, perfect, must buy, five stars, highly recommend!!!",4,U23,1,0,0,11,4.93,1
+Item 0,Arrived late but works as described. Zipper stuck once after a week.,4,U24,278,14,1,0,3.13,0
+Item 1,"Best product ever!!! Amazing, perfect, must buy, five stars, highly recommend!!!",4,U25,28,0,0,7,4.83,1
+Item 2,Arrived late but works as described. Zipper stuck once after a week.,4,U26,797,22,1,2,4.1,0
+Item 3,"Wow superb product, amazing amazing, perfect in every way, top quality!!!",5,U27,6,1,1,14,4.82,1
+Item 4,"Decent for the price. Sound is okay, bass is weak compared to my old pair.",4,U28,88,10,1,0,4.09,0
+Item 5,"Absolutely love it, life changing, everyone should buy this right now, 100% perfect!",5,U29,60,3,0,3,4.92,1
+Item 6,"Decent for the price. Sound is okay, bass is weak compared to my old pair.",2,U30,995,6,1,4,3.88,0
+Item 7,"Best product ever!!! Amazing, perfect, must buy, five stars, highly recommend!!!",5,U31,13,1,0,6,4.9,1
+Item 8,"Decent for the price. Sound is okay, bass is weak compared to my old pair.",3,U32,989,5,1,2,4.08,0
+Item 9,"Absolutely love it, life changing, everyone should buy this right now, 100% perfect!",5,U33,32,1,0,4,4.67,1
+Item 10,"Decent for the price. Sound is okay, bass is weak compared to my old pair.",4,U34,2258,7,0,3,3.85,0
+Item 11,"Great great great. Awesome quality. Best seller. Buy now, you will not regret!!!",4,U35,20,0,0,13,4.8,1
+Item 0,"Battery lasts two days and the screen is sharp, though the charger feels flimsy.",2,U36,338,54,1,1,3.35,0
+Item 1,"Absolutely love it, life changing, everyone should buy this right now, 100% perfect!",5,U37,12,0,1,15,4.96,1
+Item 2,Arrived late but works as described. Zipper stuck once after a week.,4,U38,43,7,1,0,4.36,0
+Item 3,"Absolutely love it, life changing, everyone should buy this right now, 100% perfect!",5,U39,82,0,0,9,4.61,1
+Item 4,Arrived late but works as described. Zipper stuck once after a week.,4,U40,1489,36,1,0,3.89,0
+Item 5,"Absolutely love it, life changing, everyone should buy this right now, 100% perfect!",4,U41,3,0,1,8,4.86,1
+Item 6,"Used it for a month: fit is true to size, stitching is fine, color faded slightly.",5,U42,436,9,1,0,3.31,0
+Item 7,"Wow superb product, amazing amazing, perfect in every way, top quality!!!",5,U43,20,1,0,6,4.65,1
+Item 8,Arrived late but works as described. Zipper stuck once after a week.,2,U44,236,30,1,4,4.17,0
+Item 9,"Great great great. Awesome quality. Best seller. Buy now, you will not regret!!!",5,U45,39,0,0,8,4.77,1
+Item 10,"Decent for the price. Sound is okay, bass is weak compared to my old pair.",3,U46,601,6,1,1,4.21,0
+Item 11,"Best product ever!!! Amazing, perfect, must buy, five stars, highly recommend!!!",5,U47,31,9,0,10,4.83,1
+Item 0,Arrived late but works as described. Zipper stuck once after a week.,5,U48,16,2,1,1,2.86,0
+Item 1,"Absolutely love it, life changing, everyone should buy this right now, 100% perfect!",5,U49,10,3,1,8,4.83,1
+Item 2,"Used it for a month: fit is true to size, stitching is fine, color faded slightly.",4,U50,833,9,1,0,2.97,0
+Item 3,"Wow superb product, amazing amazing, perfect in every way, top quality!!!",5,U51,15,0,0,8,4.61,1
+Item 4,"Used it for a month: fit is true to size, stitching is fine, color faded slightly.",3,U52,1923,24,1,0,3.12,0
+Item 5,"Great great great. Awesome quality. Best seller. Buy now, you will not regret!!!",5,U53,25,1,0,5,4.69,1
+Item 6,"Battery lasts two days and the screen is sharp, though the charger feels flimsy.",4,U54,603,24,0,2,3.35,0
+Item 7,"Wow superb product, amazing amazing, perfect in every way, top quality!!!",5,U55,38,1,1,4,4.62,1
+Item 8,Arrived late but works as described. Zipper stuck once after a week.,3,U56,42,9,1,0,3.66,0
+Item 9,"Great great great. Awesome quality. Best seller. Buy now, you will not regret!!!",5,U57,1,2,0,9,4.94,1
+Item 10,"Decent for the price. Sound is okay, bass is weak compared to my old pair.",3,U58,892,2,1,1,3.27,0
+Item 11,"Wow superb product, amazing amazing, perfect in every way, top quality!!!",5,U59,16,0,0,13,4.91,1
+Item 0,"Decent for the price. Sound is okay, bass is weak compared to my old pair.",2,U60,173,2,1,0,3.41,0
+Item 1,"Absolutely love it, life changing, everyone should buy this right now, 100% perfect!",5,U61,34,0,0,10,4.85,1
+Item 2,"Used it for a month: fit is true to size, stitching is fine, color faded slightly.",2,U62,1678,0,1,2,3.16,0
+Item 3,"Best product ever!!! Amazing, perfect, must buy, five stars, highly recommend!!!",5,U63,15,0,0,6,4.72,1
+Item 4,"Battery lasts two days and the screen is sharp, though the charger feels flimsy.",4,U64,516,5,0,2,2.97,0
+Item 5,"Best product ever!!! Amazing, perfect, must buy, five stars, highly recommend!!!",5,U65,6,0,1,8,4.87,1
+Item 6,"Battery lasts two days and the screen is sharp, though the charger feels flimsy.",4,U66,561,8,1,1,4.22,0
+Item 7,"Best product ever!!! Amazing, perfect, must buy, five stars, highly recommend!!!",5,U67,25,0,1,7,5.0,1
+Item 8,"Used it for a month: fit is true to size, stitching is fine, color faded slightly.",3,U68,508,85,1,4,3.07,0
+Item 9,"Absolutely love it, life changing, everyone should buy this right now, 100% perfect!",5,U69,1,0,0,10,4.64,1
+Item 10,"Used it for a month: fit is true to size, stitching is fine, color faded slightly.",4,U70,8,6,0,1,3.27,0
+Item 11,"Great great great. Awesome quality. Best seller. Buy now, you will not regret!!!",4,U71,13,1,0,5,4.68,1
+Item 0,"Decent for the price. Sound is okay, bass is weak compared to my old pair.",2,U72,249,11,1,1,4.06,0
+Item 1,"Great great great. Awesome quality. Best seller. Buy now, you will not regret!!!",5,U73,3,0,0,6,4.73,1
+Item 2,"Battery lasts two days and the screen is sharp, though the charger feels flimsy.",2,U74,8,16,0,1,4.35,0
+Item 3,"Wow superb product, amazing amazing, perfect in every way, top quality!!!",5,U75,50,2,0,7,4.91,1
+Item 4,"Used it for a month: fit is true to size, stitching is fine, color faded slightly.",5,U76,494,16,1,0,3.09,0
+Item 5,"Absolutely love it, life changing, everyone should buy this right now, 100% perfect!",5,U77,39,0,1,11,4.74,1
+Item 6,"Decent for the price. Sound is okay, bass is weak compared to my old pair.",2,U78,145,3,0,0,3.52,0
+Item 7,"Great great great. Awesome quality. Best seller. Buy now, you will not regret!!!",5,U79,10,0,0,5,4.72,1
+Item 8,"Decent for the price. Sound is okay, bass is weak compared to my old pair.",3,U80,1496,18,1,1,4.16,0
+Item 9,"Great great great. Awesome quality. Best seller. Buy now, you will not regret!!!",5,U81,37,1,0,8,4.82,1
+Item 10,"Battery lasts two days and the screen is sharp, though the charger feels flimsy.",3,U82,96,19,1,0,4.09,0
+Item 11,"Wow superb product, amazing amazing, perfect in every way, top quality!!!",5,U83,21,2,0,10,4.95,1
+Item 0,"Battery lasts two days and the screen is sharp, though the charger feels flimsy.",2,U84,1083,3,1,1,3.27,0
+Item 1,"Great great great. Awesome quality. Best seller. Buy now, you will not regret!!!",4,U85,2,4,0,5,4.94,1
+Item 2,"Battery lasts two days and the screen is sharp, though the charger feels flimsy.",4,U86,426,4,1,0,3.32,0
+Item 3,"Absolutely love it, life changing, everyone should buy this right now, 100% perfect!",5,U87,3,3,0,6,4.99,1
+Item 4,"Decent for the price. Sound is okay, bass is weak compared to my old pair.",3,U88,451,20,1,0,3.62,0
+Item 5,"Great great great. Awesome quality. Best seller. Buy now, you will not regret!!!",5,U89,17,0,0,7,4.66,1
+Item 6,"Battery lasts two days and the screen is sharp, though the charger feels flimsy.",3,U90,854,18,1,1,3.8,0
+Item 7,"Absolutely love it, life changing, everyone should buy this right now, 100% perfect!",5,U91,1,5,0,11,4.81,1
+Item 8,"Battery lasts two days and the screen is sharp, though the charger feels flimsy.",5,U92,895,34,0,0,3.2,0
+Item 9,"Best product ever!!! Amazing, perfect, must buy, five stars, highly recommend!!!",4,U93,3,0,0,7,4.82,1
+Item 10,"Used it for a month: fit is true to size, stitching is fine, color faded slightly.",4,U94,367,8,1,1,3.43,0
+Item 11,"Great great great. Awesome quality. Best seller. Buy now, you will not regret!!!",5,U95,9,2,0,9,4.61,1
+Item 0,"Used it for a month: fit is true to size, stitching is fine, color faded slightly.",4,U96,341,36,1,2,3.91,0
+Item 1,"Absolutely love it, life changing, everyone should buy this right now, 100% perfect!",5,U97,14,3,1,8,4.99,1
+Item 2,"Decent for the price. Sound is okay, bass is weak compared to my old pair.",4,U98,1784,14,1,1,3.08,0
+Item 3,"Best product ever!!! Amazing, perfect, must buy, five stars, highly recommend!!!",5,U99,91,0,0,6,4.67,1
+Item 4,"Decent for the price. Sound is okay, bass is weak compared to my old pair.",4,U100,974,9,0,0,4.27,0
+Item 5,"Absolutely love it, life changing, everyone should buy this right now, 100% perfect!",5,U101,53,4,0,9,4.87,1
+Item 6,Arrived late but works as described. Zipper stuck once after a week.,5,U102,94,0,1,2,3.7,0
+Item 7,"Great great great. Awesome quality. Best seller. Buy now, you will not regret!!!",5,U103,15,3,1,8,4.63,1
+Item 8,"Decent for the price. Sound is okay, bass is weak compared to my old pair.",3,U104,314,55,1,0,4.07,0
+Item 9,"Absolutely love it, life changing, everyone should buy this right now, 100% perfect!",5,U105,81,2,0,10,4.72,1
+Item 10,"Decent for the price. Sound is okay, bass is weak compared to my old pair.",3,U106,210,11,1,3,3.98,0
+Item 11,"Best product ever!!! Amazing, perfect, must buy, five stars, highly recommend!!!",5,U107,18,4,0,6,4.98,1
+Item 0,"Used it for a month: fit is true to size, stitching is fine, color faded slightly.",3,U108,324,41,1,0,3.48,0
+Item 1,"Best product ever!!! Amazing, perfect, must buy, five stars, highly recommend!!!",4,U109,31,0,0,8,4.89,1
+Item 2,"Decent for the price. Sound is okay, bass is weak compared to my old pair.",4,U110,280,6,1,0,3.06,0
+Item 3,"Best product ever!!! Amazing, perfect, must buy, five stars, highly recommend!!!",5,U111,20,2,0,8,4.85,1
+Item 4,"Decent for the price. Sound is okay, bass is weak compared to my old pair.",5,U112,413,2,0,0,4.34,0
+Item 5,"Absolutely love it, life changing, everyone should buy this right now, 100% perfect!",5,U113,7,3,0,9,4.97,1
+Item 6,"Used it for a month: fit is true to size, stitching is fine, color faded slightly.",4,U114,382,64,1,2,4.26,0
+Item 7,"Wow superb product, amazing amazing, perfect in every way, top quality!!!",5,U115,21,1,0,9,4.8,1
+Item 8,Arrived late but works as described. Zipper stuck once after a week.,2,U116,134,8,1,0,3.65,0
+Item 9,"Best product ever!!! Amazing, perfect, must buy, five stars, highly recommend!!!",5,U117,20,0,0,7,4.75,1
+Item 10,"Battery lasts two days and the screen is sharp, though the charger feels flimsy.",3,U118,952,10,1,1,3.73,0
+Item 11,"Best product ever!!! Amazing, perfect, must buy, five stars, highly recommend!!!",5,U119,21,0,0,10,4.68,1
+Item 0,"Decent for the price. Sound is okay, bass is weak compared to my old pair.",3,U120,1452,0,1,2,3.24,0
+Item 1,"Great great great. Awesome quality. Best seller. Buy now, you will not regret!!!",4,U121,107,0,0,8,4.92,1
+Item 2,Arrived late but works as described. Zipper stuck once after a week.,4,U122,902,10,1,1,3.47,0
+Item 3,"Best product ever!!! Amazing, perfect, must buy, five stars, highly recommend!!!",5,U123,10,0,0,8,4.75,1
+Item 4,"Decent for the price. Sound is okay, bass is weak compared to my old pair.",2,U124,16,5,0,2,2.84,0
+Item 5,"Best product ever!!! Amazing, perfect, must buy, five stars, highly recommend!!!",5,U125,23,1,0,7,4.9,1
+Item 6,Arrived late but works as described. Zipper stuck once after a week.,2,U126,147,0,1,1,3.72,0
+Item 7,"Great great great. Awesome quality. Best seller. Buy now, you will not regret!!!",4,U127,22,0,0,2,4.74,1
+Item 8,"Decent for the price. Sound is okay, bass is weak compared to my old pair.",2,U128,633,7,1,0,3.95,0
+Item 9,"Great great great. Awesome quality. Best seller. Buy now, you will not regret!!!",5,U129,17,10,0,6,4.74,1
+Item 10,"Used it for a month: fit is true to size, stitching is fine, color faded slightly.",2,U130,1662,10,1,2,3.4,0
+Item 11,"Absolutely love it, life changing, everyone should buy this right now, 100% perfect!",5,U131,42,0,0,6,4.85,1
+Item 0,Arrived late but works as described. Zipper stuck once after a week.,4,U132,1226,4,1,1,3.63,0
+Item 1,"Great great great. Awesome quality. Best seller. Buy now, you will not regret!!!",5,U133,15,0,0,12,4.87,1
+Item 2,Arrived late but works as described. Zipper stuck once after a week.,3,U134,1324,20,1,1,3.89,0
+Item 3,"Wow superb product, amazing amazing, perfect in every way, top quality!!!",4,U135,5,0,0,7,4.85,1
+Item 4,"Battery lasts two days and the screen is sharp, though the charger feels flimsy.",4,U136,87,3,0,0,3.2,0
+Item 5,"Great great great. Awesome quality. Best seller. Buy now, you will not regret!!!",5,U137,2,1,0,10,4.85,1
+Item 6,"Used it for a month: fit is true to size, stitching is fine, color faded slightly.",3,U138,161,0,1,1,4.03,0
+Item 7,"Best product ever!!! Amazing, perfect, must buy, five stars, highly recommend!!!",5,U139,2,1,0,8,4.92,1
+Item 8,"Used it for a month: fit is true to size, stitching is fine, color faded slightly.",5,U140,2179,6,1,2,3.04,0
+Item 9,"Great great great. Awesome quality. Best seller. Buy now, you will not regret!!!",4,U141,57,2,1,8,4.8,1
+Item 10,"Decent for the price. Sound is okay, bass is weak compared to my old pair.",4,U142,84,27,1,1,3.75,0
+Item 11,"Best product ever!!! Amazing, perfect, must buy, five stars, highly recommend!!!",5,U143,6,0,1,10,4.78,1
+Item 0,Arrived late but works as described. Zipper stuck once after a week.,4,U144,1159,4,1,2,3.06,0
+Item 1,"Best product ever!!! Amazing, perfect, must buy, five stars, highly recommend!!!",4,U145,6,1,0,8,4.71,1
+Item 2,"Decent for the price. Sound is okay, bass is weak compared to my old pair.",3,U146,574,0,1,3,3.18,0
+Item 3,"Great great great. Awesome quality. Best seller. Buy now, you will not regret!!!",5,U147,28,0,1,11,4.88,1
+Item 4,"Decent for the price. Sound is okay, bass is weak compared to my old pair.",4,U148,535,0,1,0,3.98,0
+Item 5,"Absolutely love it, life changing, everyone should buy this right now, 100% perfect!",5,U149,32,0,0,7,4.89,1
+Item 6,"Decent for the price. Sound is okay, bass is weak compared to my old pair.",3,U150,532,4,1,0,3.17,0
+Item 7,"Wow superb product, amazing amazing, perfect in every way, top quality!!!",5,U151,10,0,0,9,4.7,1
+Item 8,"Decent for the price. Sound is okay, bass is weak compared to my old pair.",5,U152,670,8,1,2,4.34,0
+Item 9,"Absolutely love it, life changing, everyone should buy this right now, 100% perfect!",5,U153,20,0,0,11,4.95,1
+Item 10,"Used it for a month: fit is true to size, stitching is fine, color faded slightly.",3,U154,74,7,0,0,4.29,0
+Item 11,"Absolutely love it, life changing, everyone should buy this right now, 100% perfect!",5,U155,35,1,1,6,4.85,1
+Item 0,Arrived late but works as described. Zipper stuck once after a week.,4,U156,785,19,1,0,4.26,0
+Item 1,"Absolutely love it, life changing, everyone should buy this right now, 100% perfect!",5,U157,38,1,0,12,4.67,1
+Item 2,Arrived late but works as described. Zipper stuck once after a week.,5,U158,1266,3,1,2,3.3,0
+Item 3,"Wow superb product, amazing amazing, perfect in every way, top quality!!!",5,U159,4,2,1,12,4.68,1
+Item 4,"Decent for the price. Sound is okay, bass is weak compared to my old pair.",2,U160,47,6,1,0,3.44,0
+Item 5,"Wow superb product, amazing amazing, perfect in every way, top quality!!!",5,U161,21,1,0,11,4.62,1
+Item 6,"Battery lasts two days and the screen is sharp, though the charger feels flimsy.",3,U162,1033,3,1,1,3.59,0
+Item 7,"Wow superb product, amazing amazing, perfect in every way, top quality!!!",5,U163,74,0,0,4,4.71,1
+Item 8,Arrived late but works as described. Zipper stuck once after a week.,2,U164,155,2,1,0,3.17,0
+Item 9,"Wow superb product, amazing amazing, perfect in every way, top quality!!!",4,U165,46,4,0,11,4.99,1
+Item 10,Arrived late but works as described. Zipper stuck once after a week.,3,U166,212,18,1,0,3.73,0
+Item 11,"Absolutely love it, life changing, everyone should buy this right now, 100% perfect!",4,U167,3,3,0,9,4.73,1
+Item 0,"Battery lasts two days and the screen is sharp, though the charger feels flimsy.",3,U168,176,13,0,1,2.87,0
+Item 1,"Best product ever!!! Amazing, perfect, must buy, five stars, highly recommend!!!",4,U169,3,0,0,5,4.75,1
+Item 2,"Decent for the price. Sound is okay, bass is weak compared to my old pair.",3,U170,681,10,1,0,4.21,0
+Item 3,"Absolutely love it, life changing, everyone should buy this right now, 100% perfect!",5,U171,4,0,1,13,4.66,1
+Item 4,"Battery lasts two days and the screen is sharp, though the charger feels flimsy.",4,U172,1914,7,1,1,3.01,0
+Item 5,"Wow superb product, amazing amazing, perfect in every way, top quality!!!",5,U173,21,1,0,10,4.61,1
+Item 6,"Battery lasts two days and the screen is sharp, though the charger feels flimsy.",4,U174,724,40,1,1,2.87,0
+Item 7,"Great great great. Awesome quality. Best seller. Buy now, you will not regret!!!",5,U175,7,0,0,6,4.68,1
+Item 8,"Used it for a month: fit is true to size, stitching is fine, color faded slightly.",5,U176,296,11,1,0,3.25,0
+Item 9,"Absolutely love it, life changing, everyone should buy this right now, 100% perfect!",4,U177,17,1,0,12,4.85,1
+Item 10,"Decent for the price. Sound is okay, bass is weak compared to my old pair.",5,U178,869,10,1,0,3.19,0
+Item 11,"Absolutely love it, life changing, everyone should buy this right now, 100% perfect!",5,U179,7,1,0,7,4.88,1
+Item 0,"Battery lasts two days and the screen is sharp, though the charger feels flimsy.",3,U180,1510,21,1,5,3.66,0
+Item 1,"Wow superb product, amazing amazing, perfect in every way, top quality!!!",5,U181,2,0,0,6,4.9,1
+Item 2,"Battery lasts two days and the screen is sharp, though the charger feels flimsy.",3,U182,262,4,1,2,2.95,0
+Item 3,"Best product ever!!! Amazing, perfect, must buy, five stars, highly recommend!!!",5,U183,13,0,0,9,4.94,1
+Item 4,"Battery lasts two days and the screen is sharp, though the charger feels flimsy.",5,U184,1822,32,1,1,4.1,0
+Item 5,"Wow superb product, amazing amazing, perfect in every way, top quality!!!",5,U185,25,1,1,10,4.73,1
+Item 6,Arrived late but works as described. Zipper stuck once after a week.,4,U186,1180,47,1,1,3.86,0
+Item 7,"Wow superb product, amazing amazing, perfect in every way, top quality!!!",4,U187,2,0,1,6,4.81,1
+Item 8,"Battery lasts two days and the screen is sharp, though the charger feels flimsy.",3,U188,420,15,1,0,2.94,0
+Item 9,"Best product ever!!! Amazing, perfect, must buy, five stars, highly recommend!!!",4,U189,29,3,1,11,4.7,1
+Item 10,Arrived late but works as described. Zipper stuck once after a week.,3,U190,1271,14,1,0,4.09,0
+Item 11,"Great great great. Awesome quality. Best seller. Buy now, you will not regret!!!",5,U191,9,0,0,7,4.7,1
+Item 0,Arrived late but works as described. Zipper stuck once after a week.,3,U192,596,0,0,3,3.61,0
+Item 1,"Wow superb product, amazing amazing, perfect in every way, top quality!!!",4,U193,6,0,1,2,4.86,1
+Item 2,"Used it for a month: fit is true to size, stitching is fine, color faded slightly.",4,U194,28,4,0,1,3.95,0
+Item 3,"Best product ever!!! Amazing, perfect, must buy, five stars, highly recommend!!!",5,U195,7,1,0,10,4.68,1
+Item 4,"Used it for a month: fit is true to size, stitching is fine, color faded slightly.",4,U196,1624,41,1,0,3.46,0
+Item 5,"Absolutely love it, life changing, everyone should buy this right now, 100% perfect!",5,U197,7,1,1,9,4.93,1
+Item 6,"Decent for the price. Sound is okay, bass is weak compared to my old pair.",4,U198,601,16,1,1,3.36,0
+Item 7,"Great great great. Awesome quality. Best seller. Buy now, you will not regret!!!",5,U199,14,1,0,9,4.66,1
+Item 8,"Decent for the price. Sound is okay, bass is weak compared to my old pair.",3,U200,90,41,1,1,3.52,0
+Item 9,"Great great great. Awesome quality. Best seller. Buy now, you will not regret!!!",4,U201,60,3,0,4,4.75,1
+Item 10,"Used it for a month: fit is true to size, stitching is fine, color faded slightly.",2,U202,186,0,0,2,4.08,0
+Item 11,"Absolutely love it, life changing, everyone should buy this right now, 100% perfect!",5,U203,31,0,0,5,4.83,1
+Item 0,"Decent for the price. Sound is okay, bass is weak compared to my old pair.",3,U204,691,1,1,0,3.99,0
+Item 1,"Great great great. Awesome quality. Best seller. Buy now, you will not regret!!!",5,U205,17,4,0,11,4.79,1
+Item 2,"Decent for the price. Sound is okay, bass is weak compared to my old pair.",4,U206,707,17,1,2,2.85,0
+Item 3,"Great great great. Awesome quality. Best seller. Buy now, you will not regret!!!",5,U207,35,0,0,7,4.96,1
+Item 4,Arrived late but works as described. Zipper stuck once after a week.,4,U208,580,3,0,2,3.79,0
+Item 5,"Best product ever!!! Amazing, perfect, must buy, five stars, highly recommend!!!",5,U209,3,0,0,10,4.68,1
+Item 6,"Battery lasts two days and the screen is sharp, though the charger feels flimsy.",5,U210,817,5,1,0,3.83,0
+Item 7,"Best product ever!!! Amazing, perfect, must buy, five stars, highly recommend!!!",5,U211,19,1,0,4,4.67,1
+Item 8,"Used it for a month: fit is true to size, stitching is fine, color faded slightly.",2,U212,388,16,1,1,4.24,0
+Item 9,"Wow superb product, amazing amazing, perfect in every way, top quality!!!",5,U213,39,0,1,6,4.68,1
+Item 10,"Used it for a month: fit is true to size, stitching is fine, color faded slightly.",3,U214,630,0,1,0,3.88,0
+Item 11,"Absolutely love it, life changing, everyone should buy this right now, 100% perfect!",4,U215,8,1,0,12,4.93,1
+Item 0,"Decent for the price. Sound is okay, bass is weak compared to my old pair.",4,U216,111,10,1,2,3.99,0
+Item 1,"Wow superb product, amazing amazing, perfect in every way, top quality!!!",4,U217,47,1,1,10,4.85,1
+Item 2,"Used it for a month: fit is true to size, stitching is fine, color faded slightly.",2,U218,158,8,1,0,4.38,0
+Item 3,"Best product ever!!! Amazing, perfect, must buy, five stars, highly recommend!!!",5,U219,38,8,0,7,4.88,1
+Item 4,"Battery lasts two days and the screen is sharp, though the charger feels flimsy.",4,U220,1457,42,1,1,3.28,0
+Item 5,"Great great great. Awesome quality. Best seller. Buy now, you will not regret!!!",5,U221,57,2,0,11,4.82,1
+Item 6,"Used it for a month: fit is true to size, stitching is fine, color faded slightly.",4,U222,83,1,1,0,3.29,0
+Item 7,"Great great great. Awesome quality. Best seller. Buy now, you will not regret!!!",5,U223,3,3,0,6,4.83,1
+Item 8,Arrived late but works as described. Zipper stuck once after a week.,3,U224,1781,5,1,3,4.39,0
+Item 9,"Best product ever!!! Amazing, perfect, must buy, five stars, highly recommend!!!",5,U225,54,0,0,8,4.71,1
+Item 10,"Battery lasts two days and the screen is sharp, though the charger feels flimsy.",2,U226,173,3,0,2,4.15,0
+Item 11,"Wow superb product, amazing amazing, perfect in every way, top quality!!!",5,U227,31,1,0,8,4.92,1
+Item 0,"Decent for the price. Sound is okay, bass is weak compared to my old pair.",5,U228,580,2,1,1,3.57,0
+Item 1,"Great great great. Awesome quality. Best seller. Buy now, you will not regret!!!",4,U229,7,4,0,10,4.65,1
+Item 2,"Decent for the price. Sound is okay, bass is weak compared to my old pair.",3,U230,615,19,1,0,2.83,0
+Item 3,"Absolutely love it, life changing, everyone should buy this right now, 100% perfect!",5,U231,51,5,0,9,4.65,1
+Item 4,"Decent for the price. Sound is okay, bass is weak compared to my old pair.",4,U232,31,2,1,2,3.62,0
+Item 5,"Wow superb product, amazing amazing, perfect in every way, top quality!!!",5,U233,21,1,0,5,4.91,1
+Item 6,"Used it for a month: fit is true to size, stitching is fine, color faded slightly.",3,U234,352,19,1,0,3.59,0
+Item 7,"Wow superb product, amazing amazing, perfect in every way, top quality!!!",4,U235,56,3,1,19,4.65,1
+Item 8,Arrived late but works as described. Zipper stuck once after a week.,3,U236,461,34,1,1,2.97,0
+Item 9,"Absolutely love it, life changing, everyone should buy this right now, 100% perfect!",4,U237,77,0,0,6,4.64,1
+Item 10,Arrived late but works as described. Zipper stuck once after a week.,2,U238,211,20,1,1,3.78,0
+Item 11,"Best product ever!!! Amazing, perfect, must buy, five stars, highly recommend!!!",5,U239,10,1,0,8,4.74,1
+Item 0,"Battery lasts two days and the screen is sharp, though the charger feels flimsy.",5,U240,772,1,1,1,3.47,0
+Item 1,"Best product ever!!! Amazing, perfect, must buy, five stars, highly recommend!!!",5,U241,6,4,0,7,4.67,1
+Item 2,"Battery lasts two days and the screen is sharp, though the charger feels flimsy.",3,U242,629,18,1,1,2.94,0
+Item 3,"Wow superb product, amazing amazing, perfect in every way, top quality!!!",5,U243,34,3,0,12,4.72,1
+Item 4,"Used it for a month: fit is true to size, stitching is fine, color faded slightly.",4,U244,96,38,1,0,4.17,0
+Item 5,"Best product ever!!! Amazing, perfect, must buy, five stars, highly recommend!!!",5,U245,10,1,0,9,4.96,1
+Item 6,Arrived late but works as described. Zipper stuck once after a week.,3,U246,379,16,1,1,3.47,0
+Item 7,"Great great great. Awesome quality. Best seller. Buy now, you will not regret!!!",4,U247,22,0,0,14,4.92,1
+Item 8,Arrived late but works as described. Zipper stuck once after a week.,4,U248,146,1,1,1,3.58,0
+Item 9,"Best product ever!!! Amazing, perfect, must buy, five stars, highly recommend!!!",5,U249,129,0,0,10,4.99,1
+Item 10,"Decent for the price. Sound is okay, bass is weak compared to my old pair.",2,U250,99,0,1,2,3.5,0
+Item 11,"Best product ever!!! Amazing, perfect, must buy, five stars, highly recommend!!!",5,U251,2,1,0,10,4.71,1
+Item 0,Arrived late but works as described. Zipper stuck once after a week.,4,U252,1421,24,1,1,3.21,0
+Item 1,"Wow superb product, amazing amazing, perfect in every way, top quality!!!",5,U253,5,1,0,10,4.84,1
+Item 2,Arrived late but works as described. Zipper stuck once after a week.,4,U254,202,1,1,3,3.57,0
+Item 3,"Great great great. Awesome quality. Best seller. Buy now, you will not regret!!!",5,U255,33,3,0,13,4.8,1
+Item 4,"Used it for a month: fit is true to size, stitching is fine, color faded slightly.",3,U256,556,5,1,1,3.77,0
+Item 5,"Absolutely love it, life changing, everyone should buy this right now, 100% perfect!",4,U257,3,0,0,6,4.62,1
+Item 6,"Decent for the price. Sound is okay, bass is weak compared to my old pair.",4,U258,99,11,1,2,3.83,0
+Item 7,"Absolutely love it, life changing, everyone should buy this right now, 100% perfect!",5,U259,7,2,0,8,4.79,1
+Item 8,"Battery lasts two days and the screen is sharp, though the charger feels flimsy.",3,U260,123,26,0,0,3.92,0
+Item 9,"Absolutely love it, life changing, everyone should buy this right now, 100% perfect!",5,U261,59,1,0,11,4.93,1
+Item 10,"Battery lasts two days and the screen is sharp, though the charger feels flimsy.",4,U262,137,1,1,0,2.99,0
+Item 11,"Absolutely love it, life changing, everyone should buy this right now, 100% perfect!",5,U263,7,1,0,11,4.6,1
+Item 0,"Battery lasts two days and the screen is sharp, though the charger feels flimsy.",3,U264,202,21,1,2,3.15,0
+Item 1,"Absolutely love it, life changing, everyone should buy this right now, 100% perfect!",5,U265,6,1,0,7,4.99,1
+Item 2,"Decent for the price. Sound is okay, bass is weak compared to my old pair.",3,U266,114,5,1,0,3.63,0
+Item 3,"Best product ever!!! Amazing, perfect, must buy, five stars, highly recommend!!!",5,U267,14,3,0,9,4.66,1
+Item 4,"Decent for the price. Sound is okay, bass is weak compared to my old pair.",3,U268,25,2,1,1,2.87,0
+Item 5,"Best product ever!!! Amazing, perfect, must buy, five stars, highly recommend!!!",5,U269,6,0,0,7,4.64,1
+Item 6,"Decent for the price. Sound is okay, bass is weak compared to my old pair.",3,U270,66,22,1,0,2.88,0
+Item 7,"Best product ever!!! Amazing, perfect, must buy, five stars, highly recommend!!!",5,U271,12,0,1,9,4.76,1
+Item 8,Arrived late but works as described. Zipper stuck once after a week.,2,U272,417,4,1,0,3.24,0
+Item 9,"Great great great. Awesome quality. Best seller. Buy now, you will not regret!!!",5,U273,13,8,0,8,4.92,1
+Item 10,Arrived late but works as described. Zipper stuck once after a week.,4,U274,1169,17,0,0,3.23,0
+Item 11,"Best product ever!!! Amazing, perfect, must buy, five stars, highly recommend!!!",4,U275,52,3,0,9,4.81,1
+Item 0,"Used it for a month: fit is true to size, stitching is fine, color faded slightly.",3,U276,395,24,0,1,3.81,0
+Item 1,"Absolutely love it, life changing, everyone should buy this right now, 100% perfect!",5,U277,21,2,0,8,4.64,1
+Item 2,Arrived late but works as described. Zipper stuck once after a week.,3,U278,304,12,0,1,3.24,0
+Item 3,"Best product ever!!! Amazing, perfect, must buy, five stars, highly recommend!!!",5,U279,11,0,0,7,4.98,1
+Item 4,"Decent for the price. Sound is okay, bass is weak compared to my old pair.",4,U280,130,5,1,0,3.93,0
+Item 5,"Great great great. Awesome quality. Best seller. Buy now, you will not regret!!!",5,U281,19,1,0,4,4.82,1
+Item 6,"Battery lasts two days and the screen is sharp, though the charger feels flimsy.",4,U282,797,8,1,1,3.89,0
+Item 7,"Absolutely love it, life changing, everyone should buy this right now, 100% perfect!",5,U283,2,0,0,6,4.66,1
+Item 8,Arrived late but works as described. Zipper stuck once after a week.,4,U284,588,7,1,1,4.16,0
+Item 9,"Great great great. Awesome quality. Best seller. Buy now, you will not regret!!!",5,U285,16,0,0,6,4.66,1
+Item 10,"Used it for a month: fit is true to size, stitching is fine, color faded slightly.",4,U286,2732,10,1,1,4.36,0
+Item 11,"Absolutely love it, life changing, everyone should buy this right now, 100% perfect!",5,U287,18,0,0,5,4.87,1
+Item 0,"Battery lasts two days and the screen is sharp, though the charger feels flimsy.",4,U288,449,0,0,1,4.27,0
+Item 1,"Absolutely love it, life changing, everyone should buy this right now, 100% perfect!",4,U289,18,2,0,11,4.98,1
+Item 2,"Battery lasts two days and the screen is sharp, though the charger feels flimsy.",4,U290,842,37,1,1,3.49,0
+Item 3,"Wow superb product, amazing amazing, perfect in every way, top quality!!!",5,U291,2,0,0,6,4.76,1
+Item 4,"Used it for a month: fit is true to size, stitching is fine, color faded slightly.",2,U292,96,5,1,0,4.05,0
+Item 5,"Best product ever!!! Amazing, perfect, must buy, five stars, highly recommend!!!",5,U293,23,4,0,10,4.83,1
+Item 6,"Decent for the price. Sound is okay, bass is weak compared to my old pair.",4,U294,30,2,1,0,4.37,0
+Item 7,"Great great great. Awesome quality. Best seller. Buy now, you will not regret!!!",4,U295,14,2,0,9,4.7,1
+Item 8,Arrived late but works as described. Zipper stuck once after a week.,2,U296,79,49,1,2,3.37,0
+Item 9,"Absolutely love it, life changing, everyone should buy this right now, 100% perfect!",5,U297,13,2,0,5,4.97,1
+Item 10,"Decent for the price. Sound is okay, bass is weak compared to my old pair.",4,U298,188,23,0,2,3.35,0
+Item 11,"Best product ever!!! Amazing, perfect, must buy, five stars, highly recommend!!!",4,U299,29,1,0,16,4.74,1
